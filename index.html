@@ -474,9 +474,9 @@ footer{background-color:#130921 !important;padding:46px 0 30px !important;border
 <section style="background-color:#FAF8F5 !important;" class="sp">
   <div class="wrap">
     <div class="mg">
-      <div class="mc rv"><span class="mn">500+</span><span class="ml">Students Taught</span></div>
-      <div class="mc rv"><span class="mn">5+</span><span class="ml">Years of Excellence</span></div>
-      <div class="mc rv"><span class="mn">20+</span><span class="ml">Subjects Covered</span></div>
+   <div class="mc rv"><span class="mn" data-count="500" data-suffix="+">500+</span><span class="ml">Students Taught</span></div>
+<div class="mc rv"><span class="mn" data-count="5" data-suffix="+">5+</span><span class="ml">Years of Excellence</span></div>
+<div class="mc rv"><span class="mn" data-count="20" data-suffix="+">20+</span><span class="ml">Subjects Covered</span></div>
       <div class="mc rv"><span class="mn serif" style="font-size:2.2rem !important;">⭐ 5.0</span><span class="ml">Parent Rating</span></div>
     </div>
   </div>
@@ -726,6 +726,40 @@ footer{background-color:#130921 !important;padding:46px 0 30px !important;border
   /* ── Year ── */
   var yr = document.getElementById('yr');
   if (yr) yr.textContent = new Date().getFullYear();
+     /* ── Count-up metrics ── */
+  var counters = document.querySelectorAll('[data-count]');
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function runCounter(el) {
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    var suffix = el.getAttribute('data-suffix') || '';
+    var duration = 2000;
+    var start = null;
+
+    function step(ts) {
+      if (!start) start = ts;
+      var progress = Math.min((ts - start) / duration, 1);
+      var eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = Math.floor(eased * target) + suffix;
+      if (progress < 1) {
+        requestAnimationFrame(step);
+      } else {
+        el.textContent = target + suffix;
+      }
+    }
+    requestAnimationFrame(step);
+  }
+
+  if (counters.length) {
+    if ('IntersectionObserver' in window && !reduceMotion) {
+      var cio = new IntersectionObserver(function(entries) {
+        entries.forEach(function(e) {
+          if (e.isIntersecting) { runCounter(e.target); cio.unobserve(e.target); }
+        });
+      }, { threshold: 0.5 });
+      counters.forEach(function(el) { el.textContent = '0' + (el.getAttribute('data-suffix') || ''); cio.observe(el); });
+    }
+  }
 
   /* ── Scroll reveal ── */
   var rvEls = document.querySelectorAll('.rv:not(.on)');
