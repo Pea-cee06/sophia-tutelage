@@ -309,7 +309,14 @@ h3{font-size:clamp(1rem,2.5vw,1.25rem) !important;font-weight:600 !important;}
 .icta{display:flex !important;align-items:center !important;justify-content:center !important;gap:10px !important;width:100% !important;padding:17px 22px !important;border-radius:13px !important;background-color:#25D366 !important;color:#ffffff !important;font-size:1rem !important;font-weight:700 !important;text-decoration:none !important;margin-top:20px !important;box-shadow:0 5px 22px rgba(37,211,102,.3) !important;transition:transform .2s !important;}
 .icta:hover{transform:translateY(-2px) !important;}
 
-/* ━━ TESTIMONIALS ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+/* ━━ PRICE LIST ━━ */
+.plist{list-style:none !important;display:flex !important;flex-direction:column !important;gap:10px !important;margin:6px 0 4px !important;text-align:left !important;}
+.plist li{display:flex !important;align-items:center !important;justify-content:space-between !important;gap:12px !important;padding:14px 16px !important;border-radius:12px !important;background-color:rgba(255,255,255,.07) !important;border:1px solid rgba(201,168,76,.24) !important;}
+.pname{font-size:.9rem !important;font-weight:600 !important;color:rgba(255,255,255,.9) !important;}
+.pval{font-family:'Cormorant Garamond',Georgia,serif !important;font-size:1.45rem !important;font-weight:700 !important;color:#E8C97A !important;white-space:nowrap !important;}
+.pval small{font-family:'Inter',sans-serif !important;font-size:.7rem !important;font-weight:500 !important;color:rgba(255,255,255,.5) !important;margin-left:3px !important;}
+@media(max-width:480px){.plist li{flex-direction:column !important;align-items:flex-start !important;gap:2px !important;}}
+   /* ━━ TESTIMONIALS ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
 .tg{display:grid !important;grid-template-columns:repeat(2,1fr) !important;gap:16px !important;}
 @media(max-width:640px){.tg{grid-template-columns:1fr !important;}}
 .tcard{background-color:#ffffff !important;border:1px solid rgba(61,26,92,.07) !important;border-radius:17px !important;padding:20px !important;display:flex !important;flex-direction:column !important;gap:13px !important;box-shadow:0 3px 16px rgba(61,26,92,.07) !important;}
@@ -450,7 +457,7 @@ footer{background-color:#130921 !important;padding:46px 0 30px !important;border
     <h1 id="h1" class="rv on d1" style="color:#ffffff !important;">
       Unlock Your Child's<br/><span class="gold">Brilliance at Home.</span>
     </h1>
-    <p class="hero-sub rv on d2">Expert, rigorously vetted tutors for Nigerian children across every academic level from nursery foundations through JAMB, IGCSE &amp; SAT mastery.</p>
+    <p class="hero-sub rv on d2">Expert, rigorously vetted tutors for Nigerian children across every academic level from nursery foundations through JAMB, GCSCE, IGCSE &amp; SAT mastery.</p>
     <a href="https://wa.me/2347012191990?text=Hello%20Sophia%20Tutelage!%20%F0%9F%91%8B%20I%20would%20like%20to%20book%20a%20Free%20Assessment%20for%20my%20child.%20How%20do%20we%20get%20started%3F" target="_blank" rel="noopener" class="hero-cta rv on d3"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="display:block;flex-shrink:0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.121 1.533 5.854L.057 23.786a.5.5 0 00.609.637l6.087-1.595A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.97 0-3.81-.538-5.38-1.47l-.386-.23-4.007 1.05 1.007-3.9-.253-.4A9.956 9.956 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>&nbsp;Book Your Child's Free Assessment</a>
     <p class="hero-note">No forms. No commitment. One message and we guide you.</p>
   </div>
@@ -576,9 +583,14 @@ footer{background-color:#130921 !important;padding:46px 0 30px !important;border
     <span class="lbl lg rv on">Investment in Excellence</span>
     <h2 class="rv on d1" style="color:#ffffff !important;">What does premium<br/>tuition look like?</h2>
     <div class="icard rv on d2">
-      <p class="ieye">Starting price</p>
-      <p class="iprice">₦100,000<span>&thinsp;/&thinsp;month</span></p>
-      <span class="ikinder">📌 Kindergarten level starting point</span>
+  <ul class="plist">
+  <li><span class="pname">📍 Lagos Island</span><span class="pval">from ₦150,000<small>/month</small></span></li>
+  <li><span class="pname">📍 Abuja</span><span class="pval">from ₦150,000<small>/month</small></span></li>
+  <li><span class="pname">📍 Other locations in Nigeria</span><span class="pval">from ₦100,000<small>/month</small></span></li>
+  <li><span class="pname">🌍 Diaspora students</span><span class="pval">from ₦180,000<small>/month</small></span></li>
+  <li><span class="pname">🏠 Home schooling</span><span class="pval">from ₦100,000<small>/month</small></span></li>
+</ul>
+</ul>
       <div class="idiv"></div>
       <ul class="ifeats">
         <li><span class="itick">✓</span>3 Tailored In-Person or Online Sessions Weekly (12 Sessions Monthly)</li>
@@ -587,7 +599,7 @@ footer{background-color:#130921 !important;padding:46px 0 30px !important;border
         <li><span class="itick">✓</span>Comprehensive Progress Reports &amp; Exam Simulation</li>
       </ul>
       <div class="inote">
-        <strong>📈 How pricing works:</strong> The ₦100,000/month rate is our entry fee for Kindergarten. Fees increase progressively for Primary, Secondary, and Exam Prep levels (JAMB, IGCSE, SAT). Your exact quote is shared after the free assessment with no obligation.
+     <strong>📈 How pricing works:</strong> These are starting rates per month. Fees increase progressively by class level, including Primary, Secondary and Exam Prep (JAMB, IGCSE, GCSE, A-Level, SAT). Your exact quote is shared after the free assessment with no obligation.
       </div>
       <a href="https://wa.me/2347012191990?text=Hello%20Sophia%20Tutelage!%20%F0%9F%91%8B%20I%20would%20like%20to%20book%20a%20Free%20Assessment%20for%20my%20child.%20How%20do%20we%20get%20started%3F" target="_blank" rel="noopener" class="icta"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="display:block;flex-shrink:0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.121 1.533 5.854L.057 23.786a.5.5 0 00.609.637l6.087-1.595A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.97 0-3.81-.538-5.38-1.47l-.386-.23-4.007 1.05 1.007-3.9-.253-.4A9.956 9.956 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>&nbsp;Begin with a Free Assessment</a>
     </div>
@@ -665,7 +677,7 @@ footer{background-color:#130921 !important;padding:46px 0 30px !important;border
       <details class="fitem rv"><summary class="fq2">Do you offer both home and online tutoring?<span class="fplus">+</span></summary><div class="fans">Yes, in-home sessions and live online lessons. You choose the format that suits your family&rsquo;s schedule and location.</div></details>
       <details class="fitem rv"><summary class="fq2">What ages and academic levels do you cover?<span class="fplus">+</span></summary><div class="fans">We support learners from Nursery through Primary, Junior and Senior Secondary, JAMB, IGCSE and SAT preparation. Not sure? Ask us on WhatsApp we respond promptly.</div></details>
       <details class="fitem rv"><summary class="fq2">How do you select the right tutor for my child?<span class="fplus">+</span></summary><div class="fans">Every tutor is matched on class level, target exams, learning style and personality. Our process is deliberate and quality-controlled never random.</div></details>
-      <details class="fitem rv"><summary class="fq2">What exactly does the ₦100,000 starting price cover?<span class="fplus">+</span></summary><div class="fans">The ₦100,000/month rate is our Kindergarten entry fee, 3 sessions per week (12 monthly). Fees increase by class level. Primary, Secondary, and Exam Prep (JAMB, IGCSE, SAT) are priced higher. Your exact quote is confirmed after the free assessment, with no obligation.</div></details>
+      <details class="fitem rv"><summary class="fq2">What exactly does the starting price cover?<span class="fplus">+</span></summary><div class="fans">Starting prices are per month and include 3 sessions per week (12 monthly). Fees vary by location and increase by class level. Your exact quote is confirmed after the free assessment, with no obligation.</div></details>
       <details class="fitem rv"><summary class="fq2">Are sessions one-to-one or group-based?<span class="fplus">+</span></summary><div class="fans">All sessions are 100% one-to-one. Your child receives the tutor&rsquo;s complete, undivided attention every session.</div></details>
     </div>
     <div class="tc mt36">
